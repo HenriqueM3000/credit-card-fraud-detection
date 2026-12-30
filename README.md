@@ -1,6 +1,6 @@
 # Credit Card Fraud Detection
 
-My solution to the DIO challenge **Detecção de Anomalias em Transações em Python** (Anomaly Detection in Transactions with Python). The notebook loads real credit card transactions, deals with class imbalance, compares three models and explains what led a transaction to be flagged as fraud.
+Notebook loads real credit card transactions, deals with class imbalance, compares three models and explains what led a transaction to be flagged as fraud.
 
 - **Notebook:** [`card_fraud_detection.ipynb`](card_fraud_detection.ipynb), with all outputs saved
 - **Dependencies:** [`requirements.txt`](requirements.txt)
